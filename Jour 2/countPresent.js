@@ -5,9 +5,16 @@ const rennes= [
 let i=0
 let nombreRennePresent=0
 
+const element=document.querySelector('#nombre-rennes')
+
 for(i=0;i<rennes.length;i++) {
     if(rennes[i][1]==="Présent"){
         nombreRennePresent++
     }    
 }
-console.log(`Il y a ${nombreRennePresent} rennes présents !`);
+
+const phrase=`Il y a ${nombreRennePresent} rennes présents !`;
+console.log(phrase);
+
+element.textContent=phrase
+
